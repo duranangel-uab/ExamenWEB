@@ -16,7 +16,7 @@ function inicializarDatos() {
   cargarTareas();
 }
 
-s
+
 function mostrarMensaje(elementId, mensaje, tipo) {
   const elemento = document.getElementById(elementId);
   elemento.innerHTML = `<div class="status-message status-${tipo}">${mensaje}</div>`;
